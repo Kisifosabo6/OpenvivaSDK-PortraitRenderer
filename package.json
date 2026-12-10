@@ -1,0 +1,15 @@
+{
+  "name": "com.community.character-portrait-renderer",
+  "version": "1.0.0",
+  "displayName": "Character Portrait Renderer",
+  "description": "Standalone Unity Editor tool to render transparent-background character portraits and animation sequences (with Play Mode cloth/hair/wind physics) matching the Scene View camera.",
+  "unity": "2022.3",
+  "keywords": [
+    "portrait",
+    "screenshot",
+    "transparent",
+    "animation",
+    "magicacloth",
+    "vrm"
+  ]
+}
